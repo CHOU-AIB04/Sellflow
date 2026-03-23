@@ -1,0 +1,30 @@
+{
+  "sidebar": {
+    "favorite": {
+      "part_name": "المفضلة",
+      "dashboard": "لوحة القيادة",
+      "all_orders": "جميع الطلبات"
+    },
+    "dashboard": {
+      "part_name": "لوحة التحكم",
+      "orders": "الطلبات",
+      "Pending": "قيد الانتظار",
+      "Delivered": "تم التوصيل",
+      "Canceled": "ملغاة",
+      "stores": "متاجر"
+    },
+    "Management": {
+      "part_name": "الإدارة",
+      "team_Members": "أعضاء الفريق",
+      "Products": "المنتجات",
+      "landing_pages": "صفحات الهبوط",
+      "integration": "الربط والتكامل",
+      "customers": "الزبناء"
+    },
+    "Account": {
+      "part_name": "الحساب",
+      "setting": "الإعدادات",
+      "support": "الدعم الفني"
+    }
+  }
+}

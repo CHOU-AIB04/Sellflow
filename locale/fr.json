@@ -1,0 +1,30 @@
+{
+  "sidebar": {
+    "favorite": {
+      "part_name": "Favoris",
+      "dashboard": "Tableau de bord",
+      "all_orders": "Toutes les commandes"
+    },
+    "dashboard": {
+      "part_name": "Tableau de bord",
+      "orders": "Commandes",
+      "Pending": "En attente",
+      "Delivered": "Livré",
+      "Canceled": "Annulé",
+      "stores": "Mes magasins"
+    },
+    "Management": {
+      "part_name": "Gestion",
+      "team_Members": "Membres de l'équipe",
+      "Products": "Produits",
+      "landing_pages": "Pages de destination",
+      "integration": "Intégrations",
+      "customers": "Clients"
+    },
+    "Account": {
+      "part_name" : "Compte",
+      "setting": "Paramètres",
+      "support": "Support"
+    }
+  }
+}

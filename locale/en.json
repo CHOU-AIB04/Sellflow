@@ -1,0 +1,49 @@
+{
+   "sidebar" : {
+        "favorite": {
+            "part_name" : "Favorites",
+            "dashboard" : "Dashboard",
+            "all_orders" : "All Orders"
+        },
+        "dashboard" : {
+            "part_name" : "Dashboard",
+            "orders" : "Orders",
+            "Pending" : "Pending",
+            "Delivered" : "Delivered",
+            "Canceled" : "Canceled / Returned",
+            "Confirmed" : "Confirmed",
+            "Shipped" : "Shipped",
+            "stores" : "My Stores"
+        },
+        "Management" : {
+            "part_name" : "Management",
+            "team_Members" : "Team Members",
+            "Products" : "My Product",
+            "landing_pages" : "Landing Pages",
+            "integration" : "Integrations",
+            "customers" : "Customers"
+        },
+        "Account" : {
+            "part_name" : "Account",
+            "setting": "Setting",
+            "support" : "Support"
+        }
+   },
+   "Companysidebar" : {
+        "favorite": {
+            "part_name" : "Favorites",
+            "dashboard" : "Global Dashboard",
+            "stores" : "My Stores"
+        },
+        "Management" : {
+            "part_name" : "Management",
+            "team_Members" : "Team Members",
+            "Products" : "Products",
+            "stores" : "My Stores",
+            "billing" : "Billing & Subscription",
+            "setting" : "Company Settings",
+            "customers" : "Customers"
+        }
+   }
+    
+}
